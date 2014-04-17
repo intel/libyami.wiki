@@ -21,12 +21,11 @@ we recommend force update to avoid unnecessary commit history, your pull request
  *   1+ member flags ok when patches are less than 50 lines. <BR>
  *   2+ members flag ok when patches are more than 50 lines <BR>
 1. integrate the patches manually (NOT the button on web page) <BR>
- * `git clone git@github.com/01org/libyami.git && cd libyami` <BR>
- * `git pull https://github.com/username/libyami.git master && git push origin HEAD:master` <BR>
+ * `git push git@github.com/01org/libyami.git HEAD:master` <BR>
 
-  we do not use the 'Merge pull request' button on web page, because: <BR>
-  * it creates redundant commit log. <BR>
-  * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
+ we do not use the 'Merge pull request' button on web page, because: <BR>
+ * it creates redundant commit log. <BR>
+ * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
 
 ### Test libyami with gst-omx
 https://github.com/01org/gst-omx/wiki
