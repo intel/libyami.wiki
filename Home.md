@@ -9,19 +9,19 @@ related links:
 * https://github.com/01org/omx_comp
 * https://github.com/01org/gst-omx
 
-# Code Review Process
+### Code Review Process
 1. start work on libyami by 'fork' it to your home 
 1. commit/push to your home's repo, test it on chromeos/ubuntu
 1. create 'pull requests'
 1. wait for other's review
-1. update your home's repo following feedbacks, 
+1. update your home's repo following feedbacks <BR>
 we recommend force update to avoid unnecessary commit history, your pull requests get update automatically.
 1. repeat the above two steps until no disagree
-1. you can integrate your patch (home repo) with the condition met:
-*   1+ member flag ok when patches less than 50 lines.
-*   2+ members flag ok when patches is more than 50 lines
-1. integrate the patches manually (NOT the button on web page)
-`git pull https://github.com/username/libyami.git master && git push origin HEAD:master`
-we do not use the 'Merge pull request' button on web page, because:
-* it creates redundant commit log, it looks ugly
-* it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. 
+1. you can integrate your patch (home repo) with the condition met: <BR>
+*   1+ member flag ok when patches less than 50 lines. <BR>
+*   2+ members flag ok when patches is more than 50 lines <BR>
+1. integrate the patches manually (NOT the button on web page) <BR>
+`git pull https://github.com/username/libyami.git master && git push origin HEAD:master` <BR>
+we do not use the 'Merge pull request' button on web page, because: <BR>
+* it creates redundant commit log, it looks ugly <BR>
+* it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
