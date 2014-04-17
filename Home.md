@@ -18,10 +18,10 @@ related links:
 we recommend force update to avoid unnecessary commit history, your pull requests get update automatically.
 1. repeat the above two steps until no disagree
 1. you can integrate your patch (home repo) with the condition met: <BR>
-*   1+ member flag ok when patches less than 50 lines. <BR>
-*   2+ members flag ok when patches is more than 50 lines <BR>
+ *   1+ member flag ok when patches less than 50 lines. <BR>
+ *   2+ members flag ok when patches is more than 50 lines <BR>
 1. integrate the patches manually (NOT the button on web page) <BR>
 `git pull https://github.com/username/libyami.git master && git push origin HEAD:master` <BR>
 we do not use the 'Merge pull request' button on web page, because: <BR>
-* it creates redundant commit log, it looks ugly <BR>
-* it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
+ * it creates redundant commit log, it looks ugly <BR>
+ * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
