@@ -11,6 +11,8 @@ related links:
 
 ### Code Review Process
 1. start work on libyami by 'fork' it to your home 
+1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
+ then follows by prompt.
 1. commit/push to your home's repo, test it on chromeos/ubuntu
 1. create 'pull requests'
 1. wait for other's review
@@ -20,12 +22,14 @@ we recommend force update to avoid unnecessary commit history, your pull request
 1. you can integrate your patch (home repo) with the condition met: <BR>
  *   1+ member flags ok when patches are less than 50 lines. <BR>
  *   2+ members flag ok when patches are more than 50 lines <BR>
+ *   at least one work day passed after latest patch update <BR>
 1. integrate the patches manually (NOT the button on web page) <BR>
  * `git push git@github.com/01org/libyami.git HEAD:master` <BR>
 
  we do not use the 'Merge pull request' button on web page, because: <BR>
  * it creates redundant commit log. <BR>
  * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
+1. close the pull request on web page
 
 ### Test libyami with gst-omx
 https://github.com/01org/gst-omx/wiki
