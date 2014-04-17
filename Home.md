@@ -11,14 +11,15 @@ related links:
 
 # Code Review Process
 1. start work on libyami by 'fork' it to your home 
-1. commit/push to your home's libyami, test it on chromeos/ubuntu
+1. commit/push to your home's repo, test it on chromeos/ubuntu
 1. create 'pull requests'
 1. wait for other's review
-1. update your home's repo following feedbacks, (we recommend force update to avoid unnecessary commit history)
-1. repeat the above two step until no disagree
-1. you can integrate your patch (home repo) with the condition:
-1. 1. at least one member flag ok when patches less than 50 lines.
-1. 1. at least two members flag ok when patches is more than 50 lines
+1. update your home's repo following feedbacks, 
+we recommend force update to avoid unnecessary commit history, your pull requests get update automatically.
+1. repeat the above two steps until no disagree
+1. you can integrate your patch (home repo) with the condition met:
+*   1+ member flag ok when patches less than 50 lines.
+*   2+ members flag ok when patches is more than 50 lines
 1. integrate the patches manually (NOT the button on web page)
 `git pull https://github.com/username/libyami.git master && git push origin HEAD:master`
 we do not use the 'Merge pull request' button on web page, because:
