@@ -29,7 +29,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
  we do not use the 'Merge pull request' button on web page, because: <BR>
  * it creates redundant commit log. <BR>
  * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
-1. close the pull request on web page
+1. now, the pull request is automatically close on web page.
 
 ### Test libyami with gst-omx
 https://github.com/01org/gst-omx/wiki
