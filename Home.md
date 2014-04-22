@@ -10,7 +10,6 @@ related links:
 * https://github.com/01org/gst-omx
 
 ### Code Review Process
-1. Some macros for header file is replaced by lower case ones, for example: vaapidecoder_base_h; it should be corrected
 1. start work on libyami by 'fork' it to your home 
 1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
  then follows by prompt.
@@ -36,6 +35,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
 https://github.com/01org/gst-omx/wiki
 
 ### TODO
+1. Some macros for header file is replaced by lower case ones, for example: vaapidecoder_base_h; it should be corrected
 1. data type update
 we’d use uint32_t(from stdint.h) in source code, instead of both uint32_t and uint32.
 And use some defines from limit.h instead of local define for UINT8_MAX etc.
