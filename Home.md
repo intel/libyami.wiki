@@ -41,4 +41,5 @@ And use some defines from limit.h instead of local define for UINT8_MAX etc.
 In the end, we’d remove basictype.h, but uses standard header files.
 2. log system
 it's better to control debug info in run time by some environments
-
+3. there are two log.h, one is from commom/, another is from codecparser/
+two files with identical name is not good.
