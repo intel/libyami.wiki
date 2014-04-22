@@ -31,8 +31,9 @@ we recommend force update to avoid unnecessary commit history, your pull request
  * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
 1. now, the pull request is automatically close on web page.
 
-### Test libyami with gst-omx
-https://github.com/01org/gst-omx/wiki
+### Quick Links
+* Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
+* Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
 
 ### TODO
 1. data type update
