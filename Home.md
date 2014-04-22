@@ -10,6 +10,7 @@ related links:
 * https://github.com/01org/gst-omx
 
 ### Code Review Process
+1. Some macros for header file is replaced by lower case ones, for example: vaapidecoder_base_h; it should be corrected
 1. start work on libyami by 'fork' it to your home 
 1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
  then follows by prompt.
