@@ -33,3 +33,12 @@ we recommend force update to avoid unnecessary commit history, your pull request
 
 ### Test libyami with gst-omx
 https://github.com/01org/gst-omx/wiki
+
+### TODO
+1. data type update
+we’d use uint32_t(from stdint.h) in source code, instead of both uint32_t and uint32.
+And use some defines from limit.h instead of local define for UINT8_MAX etc.
+In the end, we’d remove basictype.h, but uses standard header files.
+2. log system
+it's better to control debug info in run time by some environments
+
