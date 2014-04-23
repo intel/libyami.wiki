@@ -35,6 +35,10 @@ we recommend force update to avoid unnecessary commit history, your pull request
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
 
+### in progress features
+1. h264 encoder (guangxin)
+2. jpeg decoder (changzhi)
+
 ### TODO
 1. data type update
 we’d use uint32_t(from stdint.h) in source code, instead of both uint32_t and uint32.
@@ -44,3 +48,5 @@ In the end, we’d remove basictype.h, but uses standard header files.
 it's better to control debug info in run time by some environments
 3. there are two log.h, one is from commom/, another is from codecparser/
 two files with identical name is not good.
+4. legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
+5. vasink on ubuntu
