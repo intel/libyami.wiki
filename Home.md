@@ -50,3 +50,4 @@ it's better to control debug info in run time by some environments
 two files with identical name is not good.
 4. legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
 5. vasink on ubuntu
+6. doxygen support
