@@ -9,6 +9,11 @@ related links:
 * https://github.com/01org/omx_comp
 * https://github.com/01org/gst-omx
 
+### Coding style
+* we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/): http://www.webkit.org/coding/coding-style.html
+* codecparsers keeps the existing style from gst
+* you can apply the style check by "cp pre-commit .git/hooks/"; it is applied after git commit. so you can check/accept/reject the suggest coding style after initial commit.
+
 ### Code Review Process
 1. start work on libyami by 'fork' it to your home 
 1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
