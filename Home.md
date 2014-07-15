@@ -8,6 +8,7 @@ related links:
 * https://github.com/01org/omxil_core
 * https://github.com/01org/omx_comp
 * https://github.com/01org/gst-omx
+* http://01org.github.io/libyami_doxygen/index.html
 
 ### Coding style
 * we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/): http://www.webkit.org/coding/coding-style.html
