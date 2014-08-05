@@ -57,3 +57,9 @@ two files with identical name is not good.
 4. legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
 5. vasink on ubuntu
 6. doxygen support
+
+7. test for vp8dec, jpegdec and h264enc
+8. va drm backend support. (in chrome v4l2vda/vea, there is no X display)
+9. coded buffer pool, support mmap of coded data
+10. h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
+11. EGLImage support for decoded surface
