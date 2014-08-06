@@ -58,8 +58,9 @@ two files with identical name is not good.
 5. vasink on ubuntu
 6. doxygen support
 
-7. test for vp8dec, jpegdec and h264enc
+7. test for vp8dec, jpegdec and h264enc; then camera + jpegdec; camera+jpegdec+h264enc
 8. va drm backend support. (in chrome v4l2vda/vea, there is no X display)
 9. coded buffer pool, support mmap of coded data
 10. h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
-11. EGLImage support for decoded surface
+11. EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
+12. more fourcc/format support for encode input frame
