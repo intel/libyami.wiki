@@ -64,3 +64,4 @@ two files with identical name is not good.
 10. h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
 11. EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
 12. more fourcc/format support for encode input frame
+13. get hw aligned width/height after start()
