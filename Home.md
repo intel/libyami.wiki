@@ -65,3 +65,4 @@ two files with identical name is not good.
 11. EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
 12. more fourcc/format support for encode input frame
 13. get hw aligned width/height after start()
+14. pure C language interface, both API and data structure
