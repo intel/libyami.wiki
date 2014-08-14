@@ -5,10 +5,10 @@ It is YUMMY to your video experience on Linux like platform.
 Yami is core building block for media solution. it parses video stream and decodes them leverage hardware acceleration. one usage is to encapsulate yami into openMAX component, to be used on Chromeos, Android or Linux (by gst-omx).
 
 related links:
+* http://01org.github.io/libyami_doxygen/index.html
 * https://github.com/01org/omxil_core
 * https://github.com/01org/omx_comp
 * https://github.com/01org/gst-omx
-* http://01org.github.io/libyami_doxygen/index.html
 
 ### Coding style
 * we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/): http://www.webkit.org/coding/coding-style.html
@@ -42,28 +42,19 @@ we recommend force update to avoid unnecessary commit history, your pull request
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
 
 ### in progress features
-1. h264 encoder (guangxin)
-2. jpeg decoder (changzhi)
+1. VP8 encoder
+2. V4L2 wrapper for yami
 
 ### TODO
-1. data type update
-we’d use uint32_t(from stdint.h) in source code, instead of both uint32_t and uint32.
-And use some defines from limit.h instead of local define for UINT8_MAX etc.
-In the end, we’d remove basictype.h, but uses standard header files.
-2. log system
-it's better to control debug info in run time by some environments
-3. there are two log.h, one is from commom/, another is from codecparser/
-two files with identical name is not good.
-4. legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
-5. vasink on ubuntu
-6. doxygen support
+*. legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
+*. vasink on ubuntu
 
-7. test for vp8dec, jpegdec and h264enc; then camera + jpegdec; camera+jpegdec+h264enc
-8. va drm backend support. (in chrome v4l2vda/vea, there is no X display)
-9. coded buffer pool, support mmap of coded data
-10. h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
-11. EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
-12. more fourcc/format support for encode input frame
-13. get hw aligned width/height after start()
-14. pure C language interface, both API and data structure
-15. B frame h264 encoder support
+*. test for vp8dec, jpegdec and h264enc; then camera + jpegdec; camera+jpegdec+h264enc
+*. va drm backend support. (in chrome v4l2vda/vea, there is no X display)
+*. coded buffer pool, support mmap of coded data
+*. h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
+*. EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
+*. more fourcc/format support for encode input frame
+*. get hw aligned width/height after start()
+*. pure C language interface, both API and data structure
+*. B frame h264 encoder support
