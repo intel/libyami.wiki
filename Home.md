@@ -66,3 +66,4 @@ two files with identical name is not good.
 12. more fourcc/format support for encode input frame
 13. get hw aligned width/height after start()
 14. pure C language interface, both API and data structure
+15. B frame h264 encoder support
