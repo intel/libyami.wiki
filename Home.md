@@ -37,6 +37,54 @@ we recommend force update to avoid unnecessary commit history, your pull request
  * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
 1. now, the pull request is automatically close on web page.
 
+### Build & Run
+## related git repos
+1. git clone git://anongit.freedesktop.org/vaapi/libva
+1. git clone git://anongit.freedesktop.org/vaapi/intel-driver
+1. git clone https://github.com/01org/libyami.git
+
+## environments:
+we don't find special requirement up to now
+
+## my sample build env
+        #!/bin/sh
+        export YAMI_ROOT_DIR="/opt/yami"
+        
+        export VAAPI_PREFIX="${YAMI_ROOT_DIR}/vaapi"
+        export LIBYAMI_PREFIX="${YAMI_ROOT_DIR}/libyami"
+        ADD_PKG_CONFIG_PATH="${VAAPI_PREFIX}/lib/pkgconfig/:${LIBYAMI_PREFIX}/lib/pkgconfig/:${OMXCOMPONENT_PREFIX}/lib/pkgconfig/:/usr/lib/x86_64-linux-gnu/pkgconfig/"
+        ADD_LD_LIBRARY_PATH="${VAAPI_PREFIX}/lib/:${LIBYAMI_PREFIX}/lib/"
+        ADD_PATH="${VAAPI_PREFIX}/bin/"
+        
+        PLATFORM_ARCH_64=`uname -a | grep x86_64`
+        if [ -n "$PKG_CONFIG_PATH" ]; then
+            export PKG_CONFIG_PATH="${ADD_PKG_CONFIG_PATH}:$PKG_CONFIG_PATH"
+        elif [ -n "$PLATFORM_ARCH_64" ]; then
+            export PKG_CONFIG_PATH="${ADD_PKG_CONFIG_PATH}:/usr/lib/pkgconfig/:/usr/lib/i386-linux-gnu/pkgconfig/"
+        else 
+            export PKG_CONFIG_PATH="${ADD_PKG_CONFIG_PATH}:/usr/lib/pkgconfig/:/usr/lib/x86_64-linux-gnu/pkgconfig/"
+        fi
+        
+        export LD_LIBRARY_PATH="${ADD_LD_LIBRARY_PATH}:$LD_LIBRARY_PATH"
+        
+        export PATH="${ADD_PATH}:$PATH"
+        
+        echo "*======================current configuration============================="
+        echo "* VAAPI_PREFIX:               $VAAPI_PREFIX"
+        echo "* LIBYAMI_PREFIX:             ${LIBYAMI_PREFIX}"
+        echo "* LD_LIBRARY_PATH:            ${LD_LIBRARY_PATH}"
+        echo "* PATH:                       $PATH"
+        echo "*========================================================================="
+        
+        echo "* vaapi:      git clean -dxf && ./autogen.sh --prefix=\$VAAPI_PREFIX && make -j8 && make install"
+        echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests && make -j8 && make install"
+
+## run the unit test
+        // h264 playback
+	./decode test.h264
+        // h264 encoder
+	./encode -i raw.yuv -s IYUV -W width_value -H height_value -c AVC -o out.h264
+
 ### Quick Links
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
