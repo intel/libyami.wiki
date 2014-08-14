@@ -38,15 +38,15 @@ we recommend force update to avoid unnecessary commit history, your pull request
 1. now, the pull request is automatically close on web page.
 
 ### Build & Run
-## related git repos
+#### related git repos
 1. git clone git://anongit.freedesktop.org/vaapi/libva
 1. git clone git://anongit.freedesktop.org/vaapi/intel-driver
 1. git clone https://github.com/01org/libyami.git
 
-## environments:
+#### environments:
 we don't find special requirement up to now
 
-## my sample build env
+#### my sample build env
         #!/bin/sh
         export YAMI_ROOT_DIR="/opt/yami"
         
@@ -79,7 +79,7 @@ we don't find special requirement up to now
         echo "* vaapi:      git clean -dxf && ./autogen.sh --prefix=\$VAAPI_PREFIX && make -j8 && make install"
         echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests && make -j8 && make install"
 
-## run the unit test
+#### run the unit test
         // h264 playback
 	./decode test.h264
         // h264 encoder
