@@ -95,16 +95,17 @@ we don't find special requirement up to now
 2. V4L2 wrapper for yami
 
 ### TODO
-*. legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
-*. vasink on ubuntu
+ *. legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
+ *. vasink on ubuntu
 
-*. test for vp8dec, jpegdec and h264enc; then camera + jpegdec; camera+jpegdec+h264enc
-*. va drm backend support. (in chrome v4l2vda/vea, there is no X display)
-*. coded buffer pool, support mmap of coded data
-*. h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
-*. EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
-*. more fourcc/format support for encode input frame
-*. get hw aligned width/height after start()
-*. pure C language interface, both API and data structure
-*. B frame h264 encoder support
-*. dma_buf support for encode input
+ *. test for vp8dec, jpegdec and h264enc; then camera + jpegdec; camera+jpegdec+h264enc
+ *. va drm backend support. (in chrome v4l2vda/vea, there is no X display)
+ *. coded buffer pool, support mmap of coded data
+ *. h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
+ *. EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
+ *. more fourcc/format support for encode input frame
+ *. get hw aligned width/height after start()
+ *. pure C language interface, both API and data structure
+ *. B frame h264 encoder support
+ *. dma_buf support for encode input
+ *. move copyRawFrameData to yami
