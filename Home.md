@@ -107,3 +107,4 @@ we don't find special requirement up to now
 *. get hw aligned width/height after start()
 *. pure C language interface, both API and data structure
 *. B frame h264 encoder support
+*. dma_buf support for encode input
