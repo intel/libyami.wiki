@@ -95,9 +95,7 @@ we don't find special requirement up to now
 2. V4L2 wrapper for yami
 
 ### TODO
- * legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
- * vasink on ubuntu
-
+ * jpegenc & test
  * test for vp8dec, jpegdec and h264enc; then camera + jpegdec; camera+jpegdec+h264enc
  * va drm backend support. (in chrome v4l2vda/vea, there is no X display)
  * coded buffer pool, support mmap of coded data
@@ -108,4 +106,8 @@ we don't find special requirement up to now
  * pure C language interface, both API and data structure
  * B frame h264 encoder support
  * dma_buf support for encode input
+ * try to use yami in ffmpeg
  * move copyRawFrameData to yami
+ * legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
+ * vasink on ubuntu
+
