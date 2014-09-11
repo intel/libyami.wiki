@@ -106,6 +106,8 @@ we don't find special requirement up to now
  * dma_buf support for encode input
  * try to use yami in ffmpeg
  * move copyRawFrameData to yami
+ * vp9 decoder
+ * h265 decoder
  * legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
  * vasink on ubuntu
 
