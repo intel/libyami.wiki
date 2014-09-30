@@ -80,13 +80,14 @@ we don't find special requirement up to now
     echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests && make -j8 && make install"
 
 #### run the unit test
-* video playback
+ * video playback
   ./decode -i test.h264 [-m 0/1/2/3/4]
-* h264 encoder
+ * h264 encoder
    ./h264encode -i raw.yuv -s IYUV -W width_value -H height_value -c AVC -o out.h264
    ./h264encode -i /home/halley/media/video/raw/bear_320x192_40frames.yuv -s IYUV -W 320 -H 192 -c AVC -o out.h264
-* encode with camera
+ * encode with camera
    ./h264encode -i /dev/video0 -s YUY2 -W 640 -H 480 -c AVC -o out.h264  && ./decode -i out.h264
+
 ### Quick Links
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
