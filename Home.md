@@ -77,7 +77,7 @@ we don't find special requirement up to now
     echo "*========================================================================="
 
     echo "* vaapi:      git clean -dxf && ./autogen.sh --prefix=\$VAAPI_PREFIX && make -j8 && make install"
-    echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests && make -j8 && make install"
+    echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests --enable-tests-gles && make -j8 && make install"
 
 #### run the unit test
  * video playback
