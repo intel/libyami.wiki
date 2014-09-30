@@ -91,7 +91,7 @@ we don't find special requirement up to now
   
  * encode with camera
   
-        ./h264encode -i /dev/video0 -s YUY2 -W 640 -H 480 -c AVC -o out.h264  && ./decode -i out.h264
+        ./h264encode -i /dev/video0 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
   
 ### Quick Links
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
