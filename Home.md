@@ -81,7 +81,9 @@ we don't find special requirement up to now
 
 #### run the unit test
  * video playback
+  
         ./decode -i test.h264 [-m 0/1/2/3/4]
+  
  * h264 encoder
         ./h264encode -i raw.yuv -s IYUV -W width_value -H height_value -c AVC -o out.h264
         ./h264encode -i /home/halley/media/video/raw/bear_320x192_40frames.yuv -s IYUV -W 320 -H 192 -c AVC -o out.h264
