@@ -1,7 +1,5 @@
 ### Introduction
-Yet Another Media Infrastructure.
-
-It is YUMMY to your video experience on Linux like platform.
+Yami is short for Yet Another Media Infrastructure; It is YUMMY to your video experience on Linux like platform.
 
 Yami is core building block for media solution; with efficient/simple APIs, without external dependency. It parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
 * Hardware accelerated codec is the only gap (there is existing media framework ), for example: Chromeos/Android, maybe ffmpeg. 
