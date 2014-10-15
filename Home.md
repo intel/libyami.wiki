@@ -3,7 +3,7 @@ Yet Another Media Infrastructure.
 
 It is YUMMY to your video experience on Linux like platform.
 
-Yami is core building block for media solution with efficient/simple APIs. It parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
+Yami is core building block for media solution; with efficient/simple APIs, without external dependency. It parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
 * Hardware accelerated codec is the only gap (there is existing media framework ), for example: Chromeos/Android, maybe ffmpeg. 
 * Usage is simple enough to be interested in codec only, for example: remote desktop client/server, video surveillance.
 
