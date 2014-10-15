@@ -11,7 +11,7 @@ related links:
 * https://github.com/01org/gst-omx
 
 ### Coding style
-* we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/): http://www.webkit.org/coding/coding-style.html
+* we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/ and v4l2/, tests/): http://www.webkit.org/coding/coding-style.html
 * codecparsers keeps the existing style from gst
 * you can apply the style check by "cp pre-commit .git/hooks/"; it is applied after git commit. so you can check/accept/reject the suggest coding style after initial commit.
 
@@ -44,6 +44,9 @@ we recommend force update to avoid unnecessary commit history, your pull request
 1. git clone https://github.com/01org/libyami.git
 
 #### environments:
+1. there is no special requirement to build libyami core library.
+1. if you want to build yami decode tests with texture-video support, additional EGL/GLES2 packages are required. (sudo apt-get install libgles2-mesa-dev libegl1-mesa-dev)
+
 we don't find special requirement up to now
 
 #### my sample build env
