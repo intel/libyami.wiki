@@ -102,12 +102,11 @@ we don't find special requirement up to now
 2. V4L2 wrapper for yami
 
 ### TODO
+ * unify encode input frame and decode output frame; they can be unique and should be unique (transcoding)
  * jpegenc & test
  * test for: camera + jpegdec; camera+jpegdec+h264enc
  * coded buffer pool, support mmap of coded data
  * h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
- * EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
- * more fourcc/format support for encode input frame
  * get hw aligned width/height after start()
  * B frame h264 encoder support
  * dma_buf support for encode input
@@ -124,3 +123,6 @@ we don't find special requirement up to now
  * pure C language interface, both API and data structure
  * va drm backend support. (in chrome v4l2vda/vea, there is no X display)
  * test: h264/vp8/jpeg decode test; h264 encode test; c-api decoder/encoder test; v4l2 encoder test
+ * support camera input for encode test
+ * EGLImage support for decoded surface: getImage with RGBX first, then multiple-eglImage support
+ * more fourcc/format support for encode input frame
