@@ -11,33 +11,6 @@ Yami doesn't target GStreamer world, it can be tested by gst-omx (in a non-effic
 
 There are rich tests in yami, realized something fancy with simple yami APIs. They are more than tests.
 
-### Coding Style
-* we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/ and v4l2/, tests/): http://www.webkit.org/coding/coding-style.html
-* codecparsers keeps the existing style from gst
-* you can apply the style check by "cp pre-commit .git/hooks/"; it is applied after git commit. so you can check/accept/reject the suggest coding style after initial commit.
-
-### Code Review Process
-1. start work on libyami by 'fork' it to your home 
-1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
- then follows by prompt.
-1. commit/push to your home's repo, test it on chromeos/ubuntu
-1. create 'pull requests'
-1. wait for other's review
-1. update your home's repo following feedbacks <BR>
-we recommend force update to avoid unnecessary commit history, your pull requests get update automatically.
-1. repeat the above two steps until no disagree
-1. you can integrate your patch (home repo) with the condition met: <BR>
- *   1+ member flags ok when patches are less than 50 lines. <BR>
- *   2+ members flag ok when patches are more than 50 lines <BR>
- *   at least one work day passed after latest patch update <BR>
-1. integrate the patches manually (NOT the button on web page) <BR>
- * `git push git@github.com/01org/libyami.git HEAD:master` <BR>
-
- we do not use the 'Merge pull request' button on web page, because: <BR>
- * it creates redundant commit log. <BR>
- * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
-1. now, the pull request is automatically close on web page.
-
 ### Build & Run
 #### related git repos
 1. git clone git://anongit.freedesktop.org/vaapi/libva
@@ -131,6 +104,33 @@ Full list of supported options are:
 * JPEG encoder
 * V4L2 wrapper for yami
 * Unify encode input frame and decode output frame (transcoding)
+
+### Coding Style
+* we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/ and v4l2/, tests/): http://www.webkit.org/coding/coding-style.html
+* codecparsers keeps the existing style from gst
+* you can apply the style check by "cp pre-commit .git/hooks/"; it is applied after git commit. so you can check/accept/reject the suggest coding style after initial commit.
+
+### Code Review Process
+1. start work on libyami by 'fork' it to your home 
+1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
+ then follows by prompt.
+1. commit/push to your home's repo, test it on chromeos/ubuntu
+1. create 'pull requests'
+1. wait for other's review
+1. update your home's repo following feedbacks <BR>
+we recommend force update to avoid unnecessary commit history, your pull requests get update automatically.
+1. repeat the above two steps until no disagree
+1. you can integrate your patch (home repo) with the condition met: <BR>
+ *   1+ member flags ok when patches are less than 50 lines. <BR>
+ *   2+ members flag ok when patches are more than 50 lines <BR>
+ *   at least one work day passed after latest patch update <BR>
+1. integrate the patches manually (NOT the button on web page) <BR>
+ * `git push git@github.com/01org/libyami.git HEAD:master` <BR>
+
+ we do not use the 'Merge pull request' button on web page, because: <BR>
+ * it creates redundant commit log. <BR>
+ * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
+1. now, the pull request is automatically close on web page.
 
 ### Supported Feature
  * decode: h264, vp8, jpeg
