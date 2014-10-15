@@ -5,7 +5,9 @@ It is YUMMY to your video experience on Linux like platform.
 Yami is core building block for media solution with efficient/simple APIs. It parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
 * Hardware accelerated codec is the only gap (there is existing media framework already), for example: Chromeos/Android, maybe ffmpeg. 
 * Usage is simple enough to be interest in codec only, for example: remote desktop client, video surveillance.
+
 Yami doesn't target GStreamer, however, it can be tested by gst-omx (in a non-efficient way). 
+
 There are rich tests in yami, realized something fancy with simple yami APIs. They are more than tests.
 
 related links:
