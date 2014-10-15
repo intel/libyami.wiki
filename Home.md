@@ -7,7 +7,7 @@ Yami is core building block for media solution with efficient/simple APIs. It pa
 * Hardware accelerated codec is the only gap (there is existing media framework ), for example: Chromeos/Android, maybe ffmpeg. 
 * Usage is simple enough to be interested in codec only, for example: remote desktop client/server, video surveillance.
 
-Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate/verify vaapi feature. The tests can run without Window system (X11/Wayland etc), also supports advanced feature like texture video (dma_buf etc).
+Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate/verify vaapi features. The tests can run without Window system (X11/Wayland etc), also supports advanced feature like texture video (dma_buf etc).
 
 Yami doesn't target GStreamer world, it can be tested by gst-omx (in a non-efficient way) though. 
 
