@@ -98,13 +98,6 @@ Full list of supported options are:
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
 
-### In Progress Features
-* VP8 encoder
-* VP9 decoder
-* JPEG encoder
-* V4L2 wrapper for yami
-* Unify encode input frame and decode output frame (transcoding)
-
 ### Coding Style
 * we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/ and v4l2/, tests/): http://www.webkit.org/coding/coding-style.html
 * codecparsers keeps the existing style from gst
@@ -131,6 +124,13 @@ we recommend force update to avoid unnecessary commit history, your pull request
  * it creates redundant commit log. <BR>
  * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
 1. now, the pull request is automatically close on web page.
+
+### In Progress Features
+* VP8 encoder
+* VP9 decoder
+* JPEG encoder
+* V4L2 wrapper for yami
+* Unify encode input frame and decode output frame (transcoding)
 
 ### Supported Feature
  * decode: h264, vp8, jpeg
