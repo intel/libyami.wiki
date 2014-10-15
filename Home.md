@@ -44,8 +44,8 @@ we recommend force update to avoid unnecessary commit history, your pull request
 1. git clone https://github.com/01org/libyami.git
 
 #### environments:
-*. there is no special requirement to build libyami core library.
-*. if you want to build yami decode tests with texture-video support, additional EGL/GLES2 packages are required. (sudo apt-get install libgles2-mesa-dev libegl1-mesa-dev)
+* there is no special requirement to build libyami core library.
+* if you want to build yami decode tests with texture-video support, additional EGL/GLES2 packages are required. (sudo apt-get install libgles2-mesa-dev libegl1-mesa-dev)
 
 #### my sample build env
     #!/bin/sh
