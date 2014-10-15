@@ -91,7 +91,8 @@ Full list of supported options are:
         -s <fourcc: NV12|I420|YUY2|YV12> Note: not support now
         -N <number of frames to encode(camera default 50), useful for camera>
           
-  
+### Infrastructure Diagram
+![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.jpg)
 ### Quick Links
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
