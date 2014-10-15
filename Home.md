@@ -2,10 +2,11 @@ Yet Another Media Infrastructure.
 
 It is YUMMY to your video experience on Linux like platform.
 
-Yami is core building block for media solution. it parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
+Yami is core building block for media solution with efficient/simple APIs. It parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
 * Hardware accelerated codec is the only gap (there is existing media framework already), for example: Chromeos/Android, maybe ffmpeg. 
 * Usage is simple enough to be interest in codec only, for example: remote desktop client, video surveillance.
-* Yami doesn't target Gstream, however, it can be tested by gst-omx (in a non-efficient way). 
+Yami doesn't target GStreamer, however, it can be tested by gst-omx (in a non-efficient way). 
+There are rich tests in yami, realized something fancy with simple yami APIs. They are more than tests.
 
 related links:
 * http://01org.github.io/libyami_doxygen/index.html
@@ -134,6 +135,18 @@ Full list of supported options are:
 * V4L2 wrapper for yami
 * Unify encode input frame and decode output frame (transcoding)
 
+### supported feature
+ * decode: h264, vp8, jpeg
+ * encode: h264
+ * pure C language interface, both API and data structure
+ * va drm backend support: 
+  * by default: yami use X11 backend;  when there is no X server, yami falls back using DRM backend automatically.
+  * With “--disable-x11” configure option, libyami can be built without X11. 
+ * tests: h264/vp8/jpeg decode test; h264 encode test; c-api decoder/encoder test; v4l2 encoder test. 
+  * video texture are supported for decode/render (TFP, DRM name and dma_buf are supported)
+  * camera input are supported for encode
+ * various fourcc/format support for encode input frame
+
 ### TODO
  * test for: camera + jpegdec; camera+jpegdec+h264enc
  * coded buffer pool, support mmap of coded data
@@ -146,14 +159,3 @@ Full list of supported options are:
  * legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
  * vasink on ubuntu
 
-### supported feature
- * decode: h264, vp8, jpeg
- * encode: h264
- * pure C language interface, both API and data structure
- * va drm backend support: 
-  * by default: yami use X11 backend;  when there is no X server, yami falls back using DRM backend automatically.
-  * With “--disable-x11” configure option, libyami can be built without X11. 
- * tests: h264/vp8/jpeg decode test; h264 encode test; c-api decoder/encoder test; v4l2 encoder test. 
-  * video texture are supported for decode/render (TFP, DRM name and dma_buf are supported)
-  * camera input are supported for encode
- * various fourcc/format support for encode input frame
