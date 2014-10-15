@@ -3,18 +3,12 @@ Yet Another Media Infrastructure.
 It is YUMMY to your video experience on Linux like platform.
 
 Yami is core building block for media solution with efficient/simple APIs. It parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
-* Hardware accelerated codec is the only gap (there is existing media framework already), for example: Chromeos/Android, maybe ffmpeg. 
-* Usage is simple enough to be interest in codec only, for example: remote desktop client, video surveillance.
+* Hardware accelerated codec is the only gap (there is existing media framework ), for example: Chromeos/Android, maybe ffmpeg. 
+* Usage is simple enough to be interested in codec only, for example: remote desktop client/server, video surveillance.
 
-Yami doesn't target GStreamer, however, it can be tested by gst-omx (in a non-efficient way). 
+Yami doesn't target GStreamer world, it can be tested by gst-omx (in a non-efficient way) though. 
 
 There are rich tests in yami, realized something fancy with simple yami APIs. They are more than tests.
-
-related links:
-* http://01org.github.io/libyami_doxygen/index.html
-* https://github.com/01org/omxil_core
-* https://github.com/01org/omx_comp
-* https://github.com/01org/gst-omx
 
 ### Coding style
 * we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/ and v4l2/, tests/): http://www.webkit.org/coding/coding-style.html
@@ -161,3 +155,8 @@ Full list of supported options are:
  * legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
  * vasink on ubuntu
 
+related links:
+* http://01org.github.io/libyami_doxygen/index.html
+* https://github.com/01org/omxil_core
+* https://github.com/01org/omx_comp
+* https://github.com/01org/gst-omx
