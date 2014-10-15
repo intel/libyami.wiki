@@ -1,13 +1,13 @@
 ### Introduction
 Yami is short for Yet Another Media Infrastructure; It is YUMMY to your video experience on Linux like platform.
 
-Yami is core building block for media solution; with efficient/simple APIs, without external dependency. It parses video stream and decodes them leverage hardware acceleration. It targets two type of usage: 
+Yami is core building block for media solution; with efficient/simple APIs, without external dependency. It parses video stream and decodes/encodes them leverage hardware acceleration. It targets two type of usage: 
 * Hardware accelerated codec is the only gap (there is existing media framework ), for example: Chromeos/Android, maybe ffmpeg. 
 * Usage is simple enough to be interested in codec only, for example: remote desktop client/server, video surveillance.
 
 Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate/verify vaapi features. The tests can run without Window system (X11/Wayland etc), also supports advanced feature like texture video (dma_buf etc).
 
-Yami doesn't target GStreamer world, it can be tested by gst-omx (in a non-efficient way) though. 
+Yami doesn't target GStreamer world, it can be tested by gst-omx (in an inefficient way) though. 
 
 #### Infrastructure Diagram
 ![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.jpg)
@@ -149,6 +149,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
  * test for: camera + jpegdec; camera+jpegdec+h264enc
  * coded buffer pool, support mmap of coded data
  * h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
+ * use getOutput(VideoFrameRawData* ...) in omx, then drop VideoRenderBuffer *getOutput()
  * get hw aligned width/height after start()
  * B frame h264 encoder support
  * dma_buf support for encode input
