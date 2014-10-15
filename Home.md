@@ -47,7 +47,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
 * there is no special requirement to build libyami core library.
 * if you want to build yami decode tests with texture-video support, additional EGL/GLES2 packages are required. (sudo apt-get install libgles2-mesa-dev libegl1-mesa-dev)
 
-#### my sample build env
+#### my example build env
     #!/bin/sh
     export YAMI_ROOT_DIR="/opt/yami"
 
@@ -82,9 +82,11 @@ we recommend force update to avoid unnecessary commit history, your pull request
 
 #### run the unit test
  * video playback
+        
         ./decode -i test.h264 [-m 0/1/2/3/4]
 
-   Full list of decode options:
+Full list of decode options:
+       
        -i media file to decode
        -w wait before quit
        -f dumped raw frame fourcc
@@ -96,22 +98,27 @@ we recommend force update to avoid unnecessary commit history, your pull request
           3: texture: export video frame as drm name (RGBX) + texture from drm name
           4: texture: export video frame as dma_buf(RGBX) + texutre from dma_buf
           5: texture: export video frame as dma_buf(NV12) + texture from dma_buf
-
+          
  * h264 encoder
+        
         ./h264encode -i raw.yuv -s I420 -W width_value -H height_value -c AVC -o out.h264
-        ./h264encode -i /home/halley/media/video/raw/bear_320x192_40frames.yuv -s I420 -W 320 -H 192 -c AVC -o out.h264
+        ./h264encode -i ./bear_320x192_40frames.yuv -s I420 -W 320 -H 192 -c AVC -o out.h264
+        
  * encode with camera
+        
         ./h264encode -i /dev/video0 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
+        
 Full list of supported options are:
-    -i <source yuv filename> load YUV from a file
-    -W <width> -H <height>
-    -o <coded file> optional
-    -b <bitrate> optional
-    -f <frame rate> optional
-    -c <codec: AVC|VP8|JPEG> Note: not support now
-    -s <fourcc: NV12|IYUV|YV12> Note: not support now
-    -N <number of frames to encode(camera default 50), useful for camera>
-  
+       
+        -i <source yuv filename> load YUV from a file
+        -W <width> -H <height>
+        -o <coded file> optional
+        -b <bitrate> optional
+        -f <frame rate> optional
+        -c <codec: AVC|VP8|JPEG> Note: not support now
+        -s <fourcc: NV12|I420|YUY2|YV12> Note: not support now
+        -N <number of frames to encode(camera default 50), useful for camera>
+          
   
 ### Quick Links
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
