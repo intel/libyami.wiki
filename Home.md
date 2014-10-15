@@ -9,6 +9,9 @@ Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate
 
 Yami doesn't target GStreamer world, it can be tested by gst-omx (in a non-efficient way) though. 
 
+#### Infrastructure Diagram
+![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.jpg)
+
 ### Build & Run
 #### related git repos
 1. git clone git://anongit.freedesktop.org/vaapi/libva
@@ -91,8 +94,6 @@ Full list of supported options are:
         -s <fourcc: NV12|I420|YUY2|YV12> Note: not support now
         -N <number of frames to encode(camera default 50), useful for camera>
           
-### Infrastructure Diagram
-![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.jpg)
 ### Quick Links
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
