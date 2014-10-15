@@ -1,3 +1,4 @@
+### Introduction
 Yet Another Media Infrastructure.
 
 It is YUMMY to your video experience on Linux like platform.
@@ -10,7 +11,7 @@ Yami doesn't target GStreamer world, it can be tested by gst-omx (in a non-effic
 
 There are rich tests in yami, realized something fancy with simple yami APIs. They are more than tests.
 
-### Coding style
+### Coding Style
 * we general follows WebKit coding style in C++ code (common/, vaapi/, decoder/, encoder/ and v4l2/, tests/): http://www.webkit.org/coding/coding-style.html
 * codecparsers keeps the existing style from gst
 * you can apply the style check by "cp pre-commit .git/hooks/"; it is applied after git commit. so you can check/accept/reject the suggest coding style after initial commit.
@@ -44,10 +45,10 @@ we recommend force update to avoid unnecessary commit history, your pull request
 1. git clone https://github.com/01org/libyami.git
 
 #### environments:
-* there is no special requirement to build libyami core library.
+* there is no special dependency to build libyami core library.
 * if you want to build yami decode tests with texture-video support, additional EGL/GLES2 packages are required. (sudo apt-get install libgles2-mesa-dev libegl1-mesa-dev)
 
-#### my example build env
+#### example script for build environments
     #!/bin/sh
     export YAMI_ROOT_DIR="/opt/yami"
 
@@ -80,7 +81,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
     echo "* vaapi:      git clean -dxf && ./autogen.sh --prefix=\$VAAPI_PREFIX && make -j8 && make install"
     echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests --enable-tests-gles && make -j8 && make install"
 
-#### run the unit test
+#### Tests/Examples
  * video playback
         
         ./decode -i test.h264 [-m 0/1/2/3/4]
@@ -124,24 +125,25 @@ Full list of supported options are:
 * Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki
 * Links to all related projects: https://github.com/orgs/01org/teams/01-org-openmax
 
-### in progress features
+### In Progress Features
 * VP8 encoder
 * VP9 decoder
 * JPEG encoder
 * V4L2 wrapper for yami
 * Unify encode input frame and decode output frame (transcoding)
 
-### supported feature
+### Supported Feature
  * decode: h264, vp8, jpeg
  * encode: h264
- * pure C language interface, both API and data structure
+ * pure C language API wrapper
  * va drm backend support: 
   * by default: yami use X11 backend;  when there is no X server, yami falls back using DRM backend automatically.
   * With “--disable-x11” configure option, libyami can be built without X11. 
  * tests: h264/vp8/jpeg decode test; h264 encode test; c-api decoder/encoder test; v4l2 encoder test. 
-  * video texture are supported for decode/render (TFP, DRM name and dma_buf are supported)
+  * video texture are supported for decode/render (TFP, DRM name and dma_buf)
   * camera input are supported for encode
  * various fourcc/format support for encode input frame
+ * V4L2 codec interface wrapper
 
 ### TODO
  * test for: camera + jpegdec; camera+jpegdec+h264enc
