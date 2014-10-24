@@ -143,7 +143,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
   * video texture are supported for decode/render (TFP, DRM name and dma_buf)
   * camera input are supported for encode
  * various fourcc/format support for encode input frame
- * V4L2 codec interface wrapper
+ * V4L2 codec interface wrapper: it simulate V4L2 codec interface
 
 ### TODO
  * test for: camera + jpegdec; camera+jpegdec+h264enc
