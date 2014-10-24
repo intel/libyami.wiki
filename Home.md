@@ -24,7 +24,11 @@ Yami doesn't target GStreamer world, it can be tested by gst-omx (in an ineffici
 
 #### example script for build environments
     #!/bin/sh
-    export YAMI_ROOT_DIR="/opt/yami"
+    if [ -n "$1" ]; then
+        export export YAMI_ROOT_DIR=$1
+    else
+        export YAMI_ROOT_DIR="/opt/yami"
+    fi
 
     export VAAPI_PREFIX="${YAMI_ROOT_DIR}/vaapi"
     export LIBYAMI_PREFIX="${YAMI_ROOT_DIR}/libyami"
