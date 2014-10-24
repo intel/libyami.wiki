@@ -12,6 +12,9 @@ Yami doesn't target GStreamer world, it can be tested by gst-omx (in an ineffici
 #### Infrastructure Diagram
 ![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.jpg)
 
+### Mail list
+https://lists.01.org/mailman/listinfo/libyami
+
 ### Build & Run
 #### related git repos
 1. git clone git://anongit.freedesktop.org/vaapi/libva
