@@ -157,6 +157,11 @@ we recommend force update to avoid unnecessary commit history, your pull request
  * coded buffer pool, support mmap of coded data
  * h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
  * use getOutput(VideoFrameRawData* ...) in omx, then drop VideoRenderBuffer *getOutput()
+ * support wayland platform
+   * quick way, use yami exported frame as texture to draw in wayland/egl. RGBX format frames can be supported
+   * add wayland display to VaapiDisplay, then:
+     * yami can update a given wl_surface frame by frame
+     * export video frame as wl_buffer, to give client more option on rendering
  * get hw aligned width/height after start()
  * B frame h264 encoder support
  * dma_buf support for encode input
