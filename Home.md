@@ -65,7 +65,7 @@ https://lists.01.org/mailman/listinfo/libyami
 #### Tests/Examples
  * video playback
         
-        ./decode -i test.h264 [-m 0/1/2/3/4]
+        ./yamidecode -i test.h264 [-m 0/1/2/3/4]
 
 Full list of decode options:
        
@@ -81,14 +81,17 @@ Full list of decode options:
           4: texture: export video frame as dma_buf(RGBX) + texutre from dma_buf
           5: texture: export video frame as dma_buf(NV12) + texture from dma_buf
           
- * h264 encoder
+the initial version of decoder test shows how yami APIs work::
+https://github.com/01org/libyami/blob/904c85ab6e23e1e10f245aeea1f7dc5631df207c/tests/decode.cpp
+
+ * video recording
         
-        ./h264encode -i raw.yuv -s I420 -W width_value -H height_value -c AVC -o out.h264
-        ./h264encode -i ./bear_320x192_40frames.yuv -s I420 -W 320 -H 192 -c AVC -o out.h264
+        ./yamiencode -i raw.yuv -s I420 -W width_value -H height_value -c AVC -o out.h264
+        ./yamiencode -i ./bear_320x192_40frames.yuv -s I420 -W 320 -H 192 -c AVC -o out.h264
         
  * encode with camera
         
-        ./h264encode -i /dev/video0 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
+        ./yamiencode -i /dev/video0 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
         
 Full list of supported options are:
        
