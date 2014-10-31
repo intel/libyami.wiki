@@ -148,7 +148,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
  * pure C language API wrapper
  * va drm backend support: 
   * by default: yami use X11 backend;  when there is no X server, yami falls back using DRM backend automatically.
-  * With “--disable-x11” configure option, libyami can be built without X11. 
+  * With “--disable-x11” configure option, libyami can be built without X11. https://github.com/halleyzhao/yami-share/blob/master/yamidecode-wo-x11.png
  * tests: h264/vp8/jpeg decode test; h264 encode test; c-api decoder/encoder test; v4l2 encoder test. 
   * video texture are supported for decode/render (TFP, DRM name and dma_buf)
   * camera input are supported for encode
