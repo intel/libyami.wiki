@@ -69,19 +69,19 @@ https://lists.01.org/mailman/listinfo/libyami
 
 Full list of decode options:
        
-   -i media file to decode
-   -w wait before quit: 0:no-wait, 1:auto(jpeg wait), 2:wait
-   -f dumped fourcc [*]
-   -o dumped output dir
-   -m <render mode>
-     -1: skip video rendering
-      0: dump video frame to file
-      1: render to X window [*]
-      2: texture: render to Pixmap + texture from Pixmap [*]
-      3: texture: export video frame as drm name (RGBX) + texture from drm name
-      4: texture: export video frame as dma_buf(RGBX) + texutre from dma_buf
-      5: texture: export video frame as dma_buf(NV12) + texture from dma_buf. not implement yet
- [*] v4l2decode doesn't support the option
+       -i media file to decode  
+       -w wait before quit: 0:no-wait, 1:auto(jpeg wait), 2:wait
+       -f dumped fourcc [*]
+       -o dumped output dir
+       -m <render mode>
+         -1: skip video rendering
+          0: dump video frame to file
+          1: render to X window [*]
+          2: texture: render to Pixmap + texture from Pixmap [*]
+          3: texture: export video frame as drm name (RGBX) + texture from drm name
+          4: texture: export video frame as dma_buf(RGBX) + texutre from dma_buf [dep on recent mesa]
+          5: texture: export video frame as dma_buf(NV12) + texture from dma_buf. not implement yet
+     [*] v4l2decode doesn't support the option
           
 the initial version of decoder test shows how yami APIs work::
 https://github.com/01org/libyami/blob/904c85ab6e23e1e10f245aeea1f7dc5631df207c/tests/decode.cpp
