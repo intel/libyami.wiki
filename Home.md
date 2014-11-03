@@ -86,6 +86,8 @@ Full list of decode options:
 the initial version of decoder test shows how yami APIs work::
 https://github.com/01org/libyami/blob/904c85ab6e23e1e10f245aeea1f7dc5631df207c/tests/decode.cpp
 
+you can get raw h264 byte stream by below yamiencode or extract it from mp4 (ffmpeg/avconv -i /path/to/mp4/contains/h264 -vcodec copy -bsf h264_mp4toannexb -an -f h264 output.h264)
+
  * video recording
         
         ./yamiencode -i raw.yuv -s I420 -W width_value -H height_value -c AVC -o out.h264
