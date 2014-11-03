@@ -95,7 +95,7 @@ you can get raw h264 byte stream by below yamiencode or extract it from mp4 (ffm
         
  * encode with camera
         
-        ./yamiencode -i /dev/video0 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
+        ./yamiencode -i /dev/video0 -N 300 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
         
 Full list of supported options are:
        
