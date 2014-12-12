@@ -1,4 +1,3 @@
-### Code Review Process
 1. start work on libyami by 'fork' it to your home 
 1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
  then follows by prompt.
