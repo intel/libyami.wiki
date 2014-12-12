@@ -26,7 +26,6 @@
 ### TODO
  * test for: camera + jpegdec; camera+jpegdec+h264enc
  * coded buffer pool, support mmap of coded data
- * h264 decode optimization to avoid scan start code again for nalu input (use VideoDecodeBuffer.flag to indicate buffer type)
  * use getOutput(VideoFrameRawData* ...) in omx, then drop VideoRenderBuffer *getOutput()
  * support wayland platform
    * quick way, use yami exported frame as texture to draw in wayland/egl. RGBX format frames can be supported
