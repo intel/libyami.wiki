@@ -1,4 +1,3 @@
-### Build & Run
 #### related git repos
 1. git clone git://anongit.freedesktop.org/vaapi/libva
 1. git clone git://anongit.freedesktop.org/vaapi/intel-driver
