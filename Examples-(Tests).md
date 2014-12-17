@@ -1,4 +1,4 @@
- ## video playback
+## video playback
         
         ./yamidecode -i test.h264 [-m 0/1/2/3/4]
 
@@ -18,12 +18,21 @@ Full list of decode options:
           5: texture: export video frame as dma_buf(NV12) + texture from dma_buf. not implement yet
      [*] v4l2decode doesn't support the option
           
-the initial version of decoder test shows how yami APIs work::
+ * the initial version of decoder test shows how yami APIs work::
 https://github.com/01org/libyami/blob/904c85ab6e23e1e10f245aeea1f7dc5631df207c/tests/decode.cpp
 
-you can get raw h264 byte stream by below yamiencode or extract it from mp4 (ffmpeg/avconv -i /path/to/mp4/contains/h264 -vcodec copy -bsf h264_mp4toannexb -an -f h264 output.h264)
+ * you can get raw h264 byte stream by below yamiencode or extract it from mp4 (ffmpeg/avconv -i /path/to/mp4/contains/h264 -vcodec copy -bsf h264_mp4toannexb -an -f h264 output.h264)
 
- ## video recording
+ * if you want to try dma_buf (-m 4), recent mesa is required (from Oct'2014), here is my scripts to setup build environments:
+https://github.com/halleyzhao/yami-share/blob/master/set-yami-mesa.env
+
+ *  Decode test can be built/run without X11:
+https://github.com/halleyzhao/yami-share/blob/master/yamidecode-wo-x11.png
+ * Basic transcoding support: encoder test accepts input data from decoder output
+
+ * Testscript is added, it supports one-run-for-all: with a folder including h264/vp8/jpeg/raw-ref
+
+## video recording
         
         ./yamiencode -i raw.yuv -s I420 -W width_value -H height_value -c AVC -o out.h264
         ./yamiencode -i ./bear_320x192_40frames.yuv -s I420 -W 320 -H 192 -c AVC -o out.h264
