@@ -1,4 +1,4 @@
- * video playback
+ ## video playback
         
         ./yamidecode -i test.h264 [-m 0/1/2/3/4]
 
@@ -23,12 +23,12 @@ https://github.com/01org/libyami/blob/904c85ab6e23e1e10f245aeea1f7dc5631df207c/t
 
 you can get raw h264 byte stream by below yamiencode or extract it from mp4 (ffmpeg/avconv -i /path/to/mp4/contains/h264 -vcodec copy -bsf h264_mp4toannexb -an -f h264 output.h264)
 
- * video recording
+ ## video recording
         
         ./yamiencode -i raw.yuv -s I420 -W width_value -H height_value -c AVC -o out.h264
         ./yamiencode -i ./bear_320x192_40frames.yuv -s I420 -W 320 -H 192 -c AVC -o out.h264
         
- * encode with camera
+encode with camera
         
         ./yamiencode -i /dev/video0 -N 300 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
         
