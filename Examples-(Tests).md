@@ -41,6 +41,10 @@ encode with camera
         
         ./yamiencode -i /dev/video0 -N 300 -s YUY2 -W 640 -H 480 -c AVC -o out.h264
         
+basic transcoding:
+        
+        ./yamiencode -i /home/chronos/halley/MID.h264 -s I420 -W 640 -H 480 -c AVC -o out.h264
+
 Full list of supported options are:
        
         -i <source yuv filename> load YUV from a file
