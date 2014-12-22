@@ -3,7 +3,7 @@ Yami V4L2 wrapper targets for Chrome video codec acceleration, not Camera.
 https://github.com/halleyzhao/yami-share/blob/master/Yami_V4L2_wrapper_for_Chrome.pdf
 
 V4L2 Codec uses V4L2 interface to define decode/encode APIs.
-There is v4l2 input device as camera, v4l2 output device for 2D rendering. when we combine these two devices together, there is data in and data out; then it becomes codec interface.
+There is V4L2 input device as camera, v4l2 output device for 2D rendering. when we combine these two devices together, there is data in and data out; then it becomes codec interface.
 V4L2 interface comes with Linux in nature, so, V4L2 interface can be widely used.
 
 comparing with other codec standard (like OMXIL): 
