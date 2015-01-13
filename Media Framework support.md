@@ -22,7 +22,7 @@ it should be much easier with dma_buf.
 We needn't do anything special for native window system in either vaapi driver or codec library. with dma_buf handle exported, application can draw the video frame (dma_buf) by EGL/GLES, EGL handle native window system automatically(including wrap it into a wl_buffer internally).
 
 ## GStreamer Support
-We usually do a lot on hw video buffer sharing in GStreamer, hw video buffer are platform dependent, but the framework requires to wrap them in a generic way. we do a lot in decoder to wrap a platform dependent handle into a subclass of base video buffer, then unwrap it in video sink. and tries best to hide hw detail when a sw component request to access the frame data.
+HW video buffer are platform dependent, but GStreamer requires to wrap them in a generic way. We have to wrap the buffer in flexible way: we do a lot in decoder to wrap a platform dependent handle into a subclass of base video buffer, then unwrap it in video sink. and tries best to hide hw detail when a sw component request to access the frame data.
 
 it becomes simple when hw codec support dma_buf, since dma_buf is Linux generic. it is possible that hw video become not the 2nd class citizen any more. we don't need additional wrapper in decoder side, and we don't need a special video sink for each hw video type.
 
