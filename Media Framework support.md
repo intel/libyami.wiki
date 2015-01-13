@@ -4,10 +4,10 @@ https://github.com/01org/player-ffmpeg-yami
 
 ## OpenMAX-IL support
 We support omx in an inefficient way (copy raw video frame) now, the next is to enable EGLImage/dma_buf in this stack.
-https://github.com/01org/omxil_core
-https://github.com/01org/omx_comp
-https://github.com/01org/gst-omx
-Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki 
+* https://github.com/01org/omxil_core
+* https://github.com/01org/omx_comp
+* https://github.com/01org/gst-omx
+* Test libyami with gst-omx: https://github.com/01org/gst-omx/wiki 
 
 ## Wayland support
 We did a lot to support Wayland before:
