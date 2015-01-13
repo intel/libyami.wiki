@@ -1,11 +1,9 @@
 ### In Progress Features
-* VP8 encoder
-* JPEG encoder
 * Unify encode input frame and decode output frame (transcoding)
 
 ### Supported Feature
  * decode: h264, vp8, jpeg, vp9
- * encode: h264
+ * encode: h264, vp8, jpeg
  * pure C language API wrapper
  * va drm backend support: 
   * by default: yami use X11 backend;  when there is no X server, yami falls back using DRM backend automatically.
@@ -16,6 +14,7 @@
   * video texture are supported for decode/render (TFP, DRM name and dma_buf)
   * camera input are supported for encode
   * Report fps in decode test, support decoding only test (skip rendering)
+  * Demux support leverage libavformat,:  --enable-avformat
  * various fourcc/format support for encode input frame
  * V4L2 codec interface wrapper: it simulate V4L2 codec interface; supports either EGL/GLES or GLX.
    https://github.com/halleyzhao/yami-share/blob/master/Yami_V4L2_wrapper_for_Chrome.pdf
