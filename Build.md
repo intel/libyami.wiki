@@ -6,6 +6,7 @@
 #### environments:
 * there is no special dependency to build libyami core library.
 * if you want to build yami decode tests with texture-video support, additional EGL/GLES2 packages are required. (sudo apt-get install libgles2-mesa-dev libegl1-mesa-dev)
+* we use ffmpeg to demux container format such as .mp4 .webm .mp4, you need clone git://source.ffmpeg.org/ffmpeg.git and configure libyami with --enable-avformat to support those files.
 
 #### example script for build environments
     #!/bin/sh
