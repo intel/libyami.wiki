@@ -4,6 +4,7 @@
 ### Supported Feature
  * decode: h264, vp8, jpeg, vp9
  * encode: h264, vp8, jpeg
+ * vpp: scaling and CSC
  * pure C language API wrapper
  * va drm backend support: 
   * by default: yami use X11 backend;  when there is no X server, yami falls back using DRM backend automatically.
