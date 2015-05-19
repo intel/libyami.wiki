@@ -10,7 +10,7 @@ Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate
 Yami doesn't target GStreamer world, it can be tested by gst-omx (in an inefficient way) though. 
 
 #### Infrastructure Diagram
-![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.jpg)
+![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.png)
 
 #### Features for next major release (0.3)
 - [x] Video Post Process (Scaling and Color Space Conversion)
