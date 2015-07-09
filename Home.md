@@ -15,7 +15,7 @@ Yami doesn't target GStreamer world, it can be tested by gst-omx (in an ineffici
 #### Features for next major release (0.3)
 - [x] Video Post Process (Scaling and Color Space Conversion)
 - [ ] HEVC decoder
-- [ ] Update parser latest version
+- [x] Update parser latest version
 
 ### Mail list
 https://lists.01.org/mailman/listinfo/libyami
