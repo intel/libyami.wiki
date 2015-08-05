@@ -7,7 +7,6 @@ Yami is core building block for media solution; with efficient/simple APIs, with
 
 Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate/verify vaapi features. The tests can run without Window system (X11/Wayland etc), also supports advanced feature like texture video (dma_buf etc).
 
-Yami doesn't target GStreamer world, it can be tested by gst-omx (in an inefficient way) though. 
 
 #### Infrastructure Diagram
 ![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.png)
