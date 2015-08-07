@@ -12,9 +12,8 @@ Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate
 ![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.png)
 
 #### Features for next major release (0.3)
-- [x] Video Post Process (Scaling and Color Space Conversion)
+- [ ] HEVC encoder
 - [ ] HEVC decoder
-- [x] Update parser latest version
 
 ### Mail list
 https://lists.01.org/mailman/listinfo/libyami
