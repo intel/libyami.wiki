@@ -12,8 +12,8 @@ Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate
 ![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.png)
 
 #### Features for next major release (0.3)
-- [ ] HEVC encoder
-- [ ] HEVC decoder
+- [x] HEVC encoder
+- [x] HEVC decoder
 
 ### Mail list
 https://lists.01.org/mailman/listinfo/libyami
