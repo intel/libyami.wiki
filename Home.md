@@ -11,9 +11,9 @@ Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate
 #### Infrastructure Diagram
 ![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.png)
 
-#### Features for next major release (0.3)
-- [x] HEVC encoder
-- [x] HEVC decoder
+#### Features for next major release (0.4)
+- [ ] opencl based alpha blending
+- [ ] opencl based color reverted timestamp (maybe)
 
 ### Mail list
 https://lists.01.org/mailman/listinfo/libyami
