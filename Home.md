@@ -12,6 +12,7 @@ Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate
 ![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.png)
 
 #### Features for next major release (0.4)
+- [ ] support Android
 - [ ] opencl based alpha blending
 - [ ] opencl based color reverted timestamp (maybe)
 
