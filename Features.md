@@ -2,8 +2,8 @@
 * Unify encode input frame and decode output frame (transcoding)
 
 ### Supported Feature
- * decode: h264, vp8, jpeg, vp9
- * encode: h264, vp8, jpeg
+ * decode: h264, vp8, jpeg, vp9, h265
+ * encode: h264, vp8, jpeg, h265
  * vpp: scaling and CSC
  * pure C language API wrapper
  * va drm backend support: 
@@ -33,9 +33,7 @@
      * yami can update a given wl_surface frame by frame
      * export video frame as wl_buffer, to give client more option on rendering
  * get hw aligned width/height after start()
- * B frame h264 encoder support
  * dma_buf support for encode input
  * use yami in ffmpeg
- * h265 decoder
  * legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
  * vasink on ubuntu
