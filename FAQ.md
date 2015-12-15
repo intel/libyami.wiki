@@ -1,0 +1,2 @@
+# compile error when you build yami with --enable-static.
+this issue mentioned in https://github.com/01org/libyami/issues/377. It's libtool's bug. You can workaround this using --disable-shared if you just want static link the libyami
