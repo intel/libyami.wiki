@@ -1,7 +1,5 @@
 1. start work on libyami by 'fork' it to your home 
-1. enable coding style check by: `cp pre-commit .git/hooks/` <BR>
- then follows by prompt.
-1. commit/push to your home's repo, test it on chromeos/ubuntu
+1. commit/push to your home's repo, test it on ubuntu/centos
 1. create 'pull requests'
 1. wait for other's review
 1. update your home's repo following feedbacks <BR>
