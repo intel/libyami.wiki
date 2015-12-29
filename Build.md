@@ -25,7 +25,7 @@ Many people use sudo to configure and install. It cause problem since sudo do no
     export LIBYAMI_PREFIX="${YAMI_ROOT_DIR}/libyami"
     ADD_PKG_CONFIG_PATH="${VAAPI_PREFIX}/lib/pkgconfig/:${LIBYAMI_PREFIX}/lib/pkgconfig/"
     ADD_LD_LIBRARY_PATH="${VAAPI_PREFIX}/lib/:${LIBYAMI_PREFIX}/lib/"
-    ADD_PATH="${VAAPI_PREFIX}/bin/"
+    ADD_PATH="${VAAPI_PREFIX}/bin/:${LIBYAMI_PREFIX}/bin/"
 
     PLATFORM_ARCH_64=`uname -a | grep x86_64`
     if [ -n "$PKG_CONFIG_PATH" ]; then
