@@ -55,3 +55,17 @@ Full list of supported options are:
         -c <codec: AVC|VP8|JPEG> Note: not support now
         -s <fourcc: NV12|I420|YUY2|YV12> Note: not support now
         -N <number of frames to encode(camera default 50), useful for camera>
+
+
+
+##transcode with zero copy:
+
+        tests/yamitranscode -i xxx.264 -o 720x480.264
+
+
+## video wall sample application
+kill your x. run command like this:
+
+        example/grid xxx.264 -r 4 -c 5
+
+it will decode and display xxx.264 on a 4x5 block 
