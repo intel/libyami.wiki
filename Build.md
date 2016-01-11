@@ -54,11 +54,11 @@ Many people use sudo to configure and install. It cause problem since sudo do no
 #### OpenCL/Beignet build instructions (for Ubuntu 14.04.3 LTS)
 libyami vpp ocl depends on OpenCL extension clCreateImageFromFdINTEL, which isn't included in latest Beignet 1.1.1 (2015-10-08) release yet. So you need to build Beignet from its master branch as follows, and refer to http://www.freedesktop.org/wiki/Software/Beignet for detailed build instructions. 
 
-$ sudo apt-get install cmake pkg-config python ocl-icd-dev ocl-icd-opencl-dev libdrm-dev libxfixes-dev libxext-dev llvm-3.5-dev clang-3.5 libclang-3.5-dev libtinfo-dev libedit-dev zlib1g-dev
-$ git clone git://anongit.freedesktop.org/beignet
-$ cd beignet
-$ mkdir build
-$ cd build
-$ cmake ../
-$ make
-$ sudo make install
+    $ sudo apt-get install cmake pkg-config python ocl-icd-dev ocl-icd-opencl-dev libdrm-dev libxfixes-dev libxext-dev llvm-3.5-dev clang-3.5 libclang-3.5-dev libtinfo-dev libedit-dev zlib1g-dev
+    $ git clone git://anongit.freedesktop.org/beignet
+    $ cd beignet
+    $ mkdir build
+    $ cd build
+    $ cmake ../
+    $ make
+    $ sudo make install
