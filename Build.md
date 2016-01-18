@@ -51,7 +51,7 @@ Many people use sudo to configure and install. It cause problem since sudo do no
     echo "* ffmpeg:     git clean -dxf && ./configure --prefix=\$VAAPI_PREFIX && make -j8 && make install"
     echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests  && make -j8 && make install"
 
-#### OpenCL/Beignet build instructions (for Ubuntu 14.04.3 LTS)
+#### Build and run libyami vpp ocl blend test (for Ubuntu 14.04.3 LTS)
 libyami vpp ocl depends on OpenCL extension clCreateImageFromFdINTEL, which isn't included in latest Beignet 1.1.1 (2015-10-08) release yet. So you need to build Beignet from its master branch as follows, and refer to http://www.freedesktop.org/wiki/Software/Beignet for detailed build instructions. 
 
     $ sudo apt-get install cmake pkg-config python ocl-icd-dev ocl-icd-opencl-dev libdrm-dev libxfixes-dev libxext-dev llvm-3.5-dev clang-3.5 libclang-3.5-dev libtinfo-dev libedit-dev zlib1g-dev
@@ -62,3 +62,11 @@ libyami vpp ocl depends on OpenCL extension clCreateImageFromFdINTEL, which isn'
     $ cmake ../
     $ make
     $ sudo make install
+
+Make sure /etc/OpenCL/vendors/intel-beignet-x86_64-linux-gnu.icd exist after Beignet installation. Then you can build yami vpp ocl blend test app as below. And the test needs to run where X window is enabled. 
+
+    $ cd libyami
+    $ ./autogen.sh
+    $ ./configure --enable-oclblender --enable-tests=yes
+    $ make
+    $ examples/blend xxx.h264
