@@ -1,7 +1,8 @@
 #### related git repos
 1. git clone git://anongit.freedesktop.org/vaapi/libva
 1. git clone git://anongit.freedesktop.org/vaapi/intel-driver
-1. git clone -b release https://github.com/01org/libyami.git
+1. git clone -b apache https://github.com/01org/libyami.git
+1. git clone -b apache https://github.com/01org/libyami-utils.git
 
 #### Environments:
 * There is no special dependency to build libyami core library.
@@ -49,7 +50,7 @@ Many people use sudo to configure and install. It cause problem since sudo do no
 
     echo "* libva & intel-driver:      git clean -dxf && ./autogen.sh --prefix=\$VAAPI_PREFIX && make -j8 && make install"
     echo "* ffmpeg:     git clean -dxf && ./configure --prefix=\$VAAPI_PREFIX && make -j8 && make install"
-    echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests  && make -j8 && make install"
+    echo "* libyami & utils:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX && make -j8 && make install"
 
 #### Build and run libyami vpp ocl blend test (for Ubuntu 14.04.3 LTS)
 libyami vpp ocl depends on OpenCL extension clCreateImageFromFdINTEL, which isn't included in latest Beignet 1.1.1 (2015-10-08) release yet. So you need to build Beignet from its master branch as follows, and refer to http://www.freedesktop.org/wiki/Software/Beignet for detailed build instructions. 
@@ -66,7 +67,7 @@ libyami vpp ocl depends on OpenCL extension clCreateImageFromFdINTEL, which isn'
 Make sure /etc/OpenCL/vendors/intel-beignet-x86_64-linux-gnu.icd exist after Beignet installation. Then you can build yami vpp ocl blend test app as below. And the test needs to run where X window is enabled. 
 
     $ cd libyami
-    $ ./autogen.sh
-    $ ./configure --enable-oclblender --enable-tests=yes
-    $ make
+    $ ./autogen.sh && ./configure --enable-oclblender && make
+    $ cd libyami-utils
+    $ ./autogen.sh && ./configure --enable-oclblender && make
     $ examples/blend xxx.h264
