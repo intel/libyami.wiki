@@ -2,7 +2,7 @@
 * Unify encode input frame and decode output frame (transcoding)
 
 ### Supported Feature
- * decode: h264, vp8, jpeg, vp9, h265
+ * decode: mpeg2, vc1, h264, vp8, jpeg, vp9, h265
  * encode: h264, vp8, jpeg, h265
  * vpp: scaling and CSC
  * pure C language API wrapper
@@ -23,17 +23,3 @@
  * BAT Testscript: it supports one-run-for-all: with a folder including h264/vp8/jpeg/raw-ref,
    we can test them in one run. It serves as BAT (basic acceptance test) for pull request merge.
 
-### TODO
- * test for: camera + jpegdec; camera+jpegdec+h264enc
- * coded buffer pool, support mmap of coded data
- * use getOutput(VideoFrameRawData* ...) in omx, then drop VideoRenderBuffer *getOutput()
- * support wayland platform
-   * quick way, use yami exported frame as texture to draw in wayland/egl. RGBX format frames can be supported
-   * add wayland display to VaapiDisplay, then:
-     * yami can update a given wl_surface frame by frame
-     * export video frame as wl_buffer, to give client more option on rendering
- * get hw aligned width/height after start()
- * dma_buf support for encode input
- * use yami in ffmpeg
- * legacy codec: mpeg2 decoder/encoder, vc1 decoder, mpeg4/h263 decoder/encoder
- * vasink on ubuntu
