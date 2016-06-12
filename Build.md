@@ -2,7 +2,7 @@
 1. git clone git://anongit.freedesktop.org/vaapi/libva
 1. git clone git://anongit.freedesktop.org/vaapi/intel-driver
 1. git clone -b apache https://github.com/01org/libyami.git
-1. git clone -b apache https://github.com/01org/libyami-utils.git
+1. git clone https://github.com/01org/libyami-utils.git
 
 #### Environments:
 * There is no special dependency to build libyami core library.
