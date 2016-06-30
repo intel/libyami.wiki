@@ -13,7 +13,7 @@ From 2016/6/8, we relicense entire project from LGPL to Apache V2. We tag it as 
 You can still use LGPL licensed libyami at https://github.com/01org/libyami/tree/master, but we will freeze it as 0.3.2
 
 #### Infrastructure Diagram
-![yami infrastructure](https://github.com/01org/libyami/blob/master/doc/infrastructure.png)
+![yami infrastructure](https://github.com/01org/libyami/blob/apache/doc/infrastructure.png)
 
 ### Mail list
 https://lists.01.org/mailman/listinfo/libyami
