@@ -10,7 +10,7 @@ we recommend force update to avoid unnecessary commit history, your pull request
  *   2+ members flag ok when patches are more than 50 lines <BR>
  *   at least one work day passed after latest patch update <BR>
 1. integrate the patches manually (NOT the button on web page) <BR>
- * `git push git@github.com/01org/libyami.git HEAD:master` <BR>
+ * `git push git@github.com/01org/libyami.git HEAD:apache` <BR>
 
  we do not use the 'Merge pull request' button on web page, because: <BR>
  * it creates redundant commit log. <BR>
