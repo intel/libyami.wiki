@@ -1,6 +1,5 @@
 ## FFmpeg support
-we created patches to enable FFmpeg use libyami for h264 decoder, and created an example player for ffmpeg-yami; especially on rendering the video frame as texture:
-https://github.com/01org/player-ffmpeg-yami
+You can refer to https://github.com/01org/ffmpeg_libyami for ffmpeg integration
 
 ## Wayland support
 We did a lot to support Wayland before:
