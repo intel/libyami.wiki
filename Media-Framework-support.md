@@ -2,16 +2,7 @@
 You can refer to https://github.com/01org/ffmpeg_libyami for ffmpeg integration
 
 ## Wayland support
-We did a lot to support Wayland before:
-* add Wayland platform support in libva and driver, does hack to copy wayland-drm protocol from mesa/egl
-* add Wayland platform in middleware, gstreamer-vaapi for example
-
-the defects are:
-* so far, only plain rendering is supported: wl_surface_attach/wl_surface_damage; texture video rendering is still a gap
-* the shared wl_display/wl_window/wl_event_queue are complex and problematic
-
-it should be much easier with dma_buf.
-We needn't do anything special for native window system in either vaapi driver or codec library. with dma_buf handle exported, application can draw the video frame (dma_buf) by EGL/GLES, EGL handle native window system automatically(including wrap it into a wl_buffer internally).
+We support wayland, you can refer to https://github.com/01org/libyami-utils/blob/master/tests/decodeoutput.cpp#L730 and 
 
 ## GStreamer Support
 HW video buffer are platform dependent, but GStreamer requires to wrap them in a generic way. We have to wrap the buffer in flexible way: we do a lot in decoder to wrap a platform dependent handle into a subclass of base video buffer, then unwrap it in video sink. and tries best to hide hw detail when a sw component request to access the frame data.
