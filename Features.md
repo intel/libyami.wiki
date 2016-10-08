@@ -2,9 +2,9 @@
 * Unify encode input frame and decode output frame (transcoding)
 
 ### Supported Feature
- * decode: mpeg2, vc1, h264, vp8, jpeg, vp9, h265
- * encode: h264, vp8, jpeg, h265
- * vpp: scaling and CSC
+ * decode: mpeg2, vc1, h264, h265, vp8, vp9, jpeg
+ * encode: h264, h265, vp8, vp9, jpeg
+ * vpp: scaling and CSC, deinterlace, denoise, sharpen, alpha blend 
  * pure C language API wrapper
  * va drm backend support: 
   * by default: yami use X11 backend;  when there is no X server, yami falls back using DRM backend automatically.
