@@ -8,7 +8,7 @@ Yami is core building block for media solution; with efficient/simple APIs, with
 Yami servers as develop kit for VAAPI, it has rich tests/examples to demonstrate/verify vaapi features. The tests can run without Window system (X11/Wayland etc), also supports advanced feature like texture video (dma_buf etc).
 
 ### Relicense from LGPL to Apache V2
-From 2016/6/8, we relicense entire project from LGPL to Apache V2. We tag it as 0.4 and put it in apache branch.We suggest you try it. We will wait 2~3 month, if the code is stable enough, we will tag it as 1.0 and rename it to master branch.
+From 2016/6/8, we relicense entire project from LGPL to Apache V2. We put it in apache branch.We suggest you try it.
 
 You can still use LGPL licensed libyami at https://github.com/01org/libyami/tree/master, but we will freeze it as 0.3.2
 
