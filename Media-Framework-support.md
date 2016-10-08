@@ -2,7 +2,7 @@
 You can refer to https://github.com/01org/ffmpeg_libyami for ffmpeg integration
 
 ## Wayland support
-We support wayland, you can refer to https://github.com/01org/libyami-utils/blob/master/tests/decodeoutput.cpp#L730 and 
+We support wayland, you can refer to https://github.com/01org/libyami-utils/blob/master/tests/decodeoutput.cpp#L730 for details
 
 ## GStreamer Support
 HW video buffer are platform dependent, but GStreamer requires to wrap them in a generic way. We have to wrap the buffer in flexible way: we do a lot in decoder to wrap a platform dependent handle into a subclass of base video buffer, then unwrap it in video sink. and tries best to hide hw detail when a sw component request to access the frame data.
