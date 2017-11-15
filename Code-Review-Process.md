@@ -1,5 +1,6 @@
 1. start work on libyami by 'fork' it to your home 
 1. commit/push to your home's repo, test it on ubuntu/centos
+ * please reference any issues in your git commit message body
 1. create 'pull requests'
 1. wait for other's review
 1. update your home's repo following feedbacks <BR>
