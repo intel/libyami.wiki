@@ -1,19 +1,19 @@
 1. start work on libyami by 'fork' it to your home 
 1. commit/push to your home's repo, test it on ubuntu/centos
- * please reference any issues in your git commit message body
+    * please reference any issues in your git commit message body
 1. create 'pull requests'
 1. wait for other's review
 1. update your home's repo following feedbacks <BR>
 we recommend force update to avoid unnecessary commit history, your pull requests get update automatically.
 1. repeat the above two steps until no disagree
 1. you can integrate your patch (home repo) with the condition met: <BR>
- *   1+ member flags ok when patches are less than 50 lines. <BR>
- *   2+ members flag ok when patches are more than 50 lines <BR>
- *   at least one work day passed after latest patch update <BR>
+     *   1+ member flags ok when patches are less than 50 lines. <BR>
+     *   2+ members flag ok when patches are more than 50 lines <BR>
+     *   at least one work day passed after latest patch update <BR>
 1. integrate the patches manually (NOT the button on web page) <BR>
- * `git push git@github.com/01org/libyami.git HEAD:apache` <BR>
+     * `git push git@github.com/01org/libyami.git HEAD:apache` <BR>
 
- we do not use the 'Merge pull request' button on web page, because: <BR>
- * it creates redundant commit log. <BR>
- * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
+     we do not use the 'Merge pull request' button on web page, because: <BR>
+     * it creates redundant commit log. <BR>
+     * it creates unclear parent-child relation between commits when two merge requests basing on unique commit id. <BR>
 1. now, the pull request is automatically close on web page.
