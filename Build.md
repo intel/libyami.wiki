@@ -31,7 +31,7 @@ Many people use sudo to configure and install. It cause problem since sudo do no
     PLATFORM_ARCH_64=`uname -a | grep x86_64`
     if [ -n "$PKG_CONFIG_PATH" ]; then
         export PKG_CONFIG_PATH="${ADD_PKG_CONFIG_PATH}:$PKG_CONFIG_PATH"
-    elif [ -n "$PLATFORM_ARCH_64" ]; then
+    elif [ -z "$PLATFORM_ARCH_64" ]; then
         export PKG_CONFIG_PATH="${ADD_PKG_CONFIG_PATH}:/usr/lib/pkgconfig/:/usr/lib/i386-linux-gnu/pkgconfig/"
     else 
         export PKG_CONFIG_PATH="${ADD_PKG_CONFIG_PATH}:/usr/lib/pkgconfig/:/usr/lib/x86_64-linux-gnu/pkgconfig/"
